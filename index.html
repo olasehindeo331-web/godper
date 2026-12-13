@@ -1,60 +1,239 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b0b0b">
-<meta name="description" content="Discover Android apps from GOD'S MOMENT GLOBAL TECH.">
-<title>GOD'S MOMENT GLOBAL TECH | App Downloads</title>
+<meta name="theme-color" content="#080d18">
+<title>GOD'S MOMENT GLOBAL TECH</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
-:root{--gold:#d8b45a;--bg:#0b0b0b;--panel:#171717;--muted:#bdb7a8}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-header{padding:22px 18px;border-bottom:1px solid #393124;background:#101010}
-.wrap{max-width:980px;margin:auto}.brand{font-weight:800;letter-spacing:1.5px;color:var(--gold);font-size:19px}
-nav{margin-top:10px;font-size:14px;color:var(--muted)}nav a{color:var(--muted);text-decoration:none;margin-right:16px}
-.hero{padding:58px 18px 42px;text-align:center;background:radial-gradient(ellipse at top,#302718 0%,#0b0b0b 65%)}
-.tag{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:bold}
-h1{font-size:clamp(30px,7vw,52px);line-height:1.12;margin:14px 0}
-.hero p{max-width:620px;margin:0 auto;color:var(--muted)}
-section{padding:28px 18px 48px}.section-title{color:var(--gold);font-size:25px;margin:0 0 18px}
-.app{background:var(--panel);border:1px solid #4a3b20;border-radius:18px;padding:22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.app-icon{width:76px;height:76px;border-radius:18px;background:#282116;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:30px;font-weight:bold}
-.app-info{flex:1;min-width:190px}.app-info h3{margin:0 0 5px;font-size:21px}.app-info p{margin:0;color:var(--muted);font-size:14px}
-.btn{display:inline-block;background:var(--gold);color:#17120a;text-decoration:none;font-weight:bold;padding:12px 20px;border-radius:9px;margin-top:14px}
-.note{font-size:12px;color:#a9a397;margin-top:12px}
-footer{text-align:center;padding:28px 18px;border-top:1px solid #393124;color:var(--muted);font-size:13px}
-footer a{color:var(--gold);text-decoration:none}
+*{box-sizing:border-box}
+body{margin:0;background:#080d18;color:#f4f7ff;font-family:Arial,sans-serif;line-height:1.6}
+header{padding:20px;background:#101a2b;border-bottom:1px solid #263b58}
+.wrap{max-width:950px;margin:auto;padding:0 18px}
+.brand{color:#60a5fa;font-weight:bold;letter-spacing:1px;font-size:19px}
+nav{margin-top:12px}
+nav a{color:#b8c9df;text-decoration:none;margin-right:15px}
+.hero{text-align:center;padding:55px 15px;background:radial-gradient(ellipse at top,#17345a,#080d18 70%)}
+.tag{color:#60a5fa;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(30px,7vw,48px);line-height:1.15}
+.muted{color:#a8b5c9}
+section{padding:30px 0}
+.panel{background:#111c2e;border:1px solid #29415f;border-radius:16px;padding:22px;margin-bottom:20px}
+h2{color:#60a5fa}
+input{display:block;width:100%;padding:14px;margin:12px 0;background:#080f1d;border:1px solid #344b68;border-radius:9px;color:white;font-size:16px}
+button,.btn{display:inline-block;padding:12px 18px;border:0;border-radius:9px;background:#3185e9;color:white;text-decoration:none;font-weight:bold;cursor:pointer;margin:5px 5px 5px 0}
+.secondary{background:#263b58}
+.hidden{display:none!important}
+.message{color:#93c5fd;margin-top:12px;overflow-wrap:anywhere}
+.app{background:#111c2e;padding:20px;border-radius:14px;border:1px solid #29415f}
+footer{text-align:center;padding:25px;color:#9caec4;border-top:1px solid #263b58}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <div class="brand">GOD'S MOMENT GLOBAL TECH</div>
-  <nav><a href="#home">Home</a><a href="#apps">All Apps</a><a href="#contact">Contact</a></nav>
-</div></header>
+
+<header>
+<div class="wrap">
+<div class="brand">GOD'S MOMENT GLOBAL TECH</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#apps">Apps</a>
+<a href="#account">Account</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
 <main>
-  <div class="hero" id="home"><div class="wrap">
-    <div class="tag">ANDROID APP DOWNLOAD CENTRE</div>
-    <h1>Your Apps.<br>One Destination.</h1>
-    <p>Welcome to GOD'S MOMENT GLOBAL TECH. Explore our Android applications and download the apps you need.</p>
-  </div></div>
-  <section id="apps"><div class="wrap">
-    <h2 class="section-title">Available Apps</h2>
-    <article class="app">
-      <div class="app-icon">GP</div>
-      <div class="app-info">
-        <h3>God Perfection Tech</h3>
-        <p>Android application by GOD'S MOMENT GLOBAL TECH.</p>
-        <a class="btn" href="https://drive.google.com/uc?export=download&id=1-n7vvUkeC4kiJaKLftj7cGTSYzn3XTrG" target="_blank" rel="noopener">Download APK</a>
-        <div class="note">Android APK • Check the app's permissions and install only if you trust its source.</div>
-      </div>
-    </article>
-  </div></section>
-  <section id="contact"><div class="wrap">
-    <h2 class="section-title">Contact Us</h2>
-    <p>Need help with an app? Contact GOD'S MOMENT GLOBAL TECH on WhatsApp.</p>
-    <a class="btn" href="https://wa.me/2349079127875" target="_blank" rel="noopener">Chat on WhatsApp</a>
-  </div></section>
+<div class="hero" id="home">
+<div class="tag">ANDROID TECHNOLOGY CENTRE</div>
+<h1>Your Apps.<br>One Destination.</h1>
+<p class="muted">Discover Android applications and technology services.</p>
+</div>
+
+<div class="wrap">
+
+<section id="account">
+<div class="panel" id="authPanel">
+<h2>Customer Account</h2>
+<p class="muted">Register or log in to access your account.</p>
+
+<form id="registerForm">
+<h3>Create an account</h3>
+<input id="name" type="text" placeholder="Full name" required>
+<input id="regEmail" type="email" placeholder="Email address" required>
+<input id="regPassword" type="password" placeholder="Create password (minimum 8 characters)" minlength="8" required>
+<button type="submit">Register</button>
+</form>
+
+<hr>
+
+<form id="loginForm">
+<h3>Customer Login</h3>
+<input id="loginEmail" type="email" placeholder="Email address" required>
+<input id="loginPassword" type="password" placeholder="Password" required>
+<button type="submit">Login</button>
+</form>
+
+<button class="secondary" id="forgotBtn" type="button">Forgot password?</button>
+<p id="authMessage" class="message" aria-live="polite"></p>
+</div>
+
+<div class="panel hidden" id="dashboard">
+<h2>Customer Dashboard</h2>
+<p>Welcome, <strong id="customerName">Customer</strong>!</p>
+<p class="muted" id="customerEmail"></p>
+<p>You are successfully logged in.</p>
+<button id="logoutBtn">Log out</button>
+</div>
+</section>
+
+<section id="apps">
+<h2>Available Apps</h2>
+<div class="app">
+<h3>God Perfection Tech</h3>
+<p class="muted">Android application by GOD'S MOMENT GLOBAL TECH.</p>
+<a class="btn" href="https://drive.google.com/uc?export=download&id=1-n7vvUkeC4kiJaKLftj7cGTSYzn3XTrG" target="_blank" rel="noopener">Download APK</a>
+<p class="muted">Android APK. Install only if you trust its source.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p class="muted">Need help? Contact our team on WhatsApp.</p>
+<a class="btn" href="https://wa.me/2349079127875" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</section>
+
+</div>
 </main>
-<footer>© <span id="year"></span> GOD'S MOMENT GLOBAL TECH. All rights reserved.</footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+
+<footer>
+© <span id="year"></span> GOD'S MOMENT GLOBAL TECH. All rights reserved.
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+// Supabase connection
+const SUPABASE_URL = "https://yrfwjtjezcfzvgtyrwml.supabase.co";
+const SUPABASE_KEY = "PASTE_YOUR_sb_publishable_KEY_HERE";
+
+const client = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+const authPanel = document.getElementById("authPanel");
+const dashboard = document.getElementById("dashboard");
+const message = document.getElementById("authMessage");
+
+function showMessage(text) {
+  message.textContent = text;
+}
+
+async function refreshAccount() {
+  const {data, error} = await client.auth.getUser();
+
+  if(error || !data.user) {
+    authPanel.classList.remove("hidden");
+    dashboard.classList.add("hidden");
+    return;
+  }
+
+  const user = data.user;
+  const fullName = user.user_metadata?.full_name || "Customer";
+
+  document.getElementById("customerName").textContent = fullName;
+  document.getElementById("customerEmail").textContent = user.email || "";
+
+  authPanel.classList.add("hidden");
+  dashboard.classList.remove("hidden");
+}
+
+// Registration
+document.getElementById("registerForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  showMessage("Creating your account...");
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("regEmail").value.trim();
+  const password = document.getElementById("regPassword").value;
+
+  const {data, error} = await client.auth.signUp({
+    email,
+    password,
+    options: {
+      data: {full_name: name},
+      emailRedirectTo: window.location.origin
+    }
+  });
+
+  if(error) {
+    showMessage(error.message);
+    return;
+  }
+
+  if(data.session) {
+    showMessage("Registration successful!");
+    await refreshAccount();
+  } else {
+    showMessage("Account created! Check your email to confirm registration.");
+  }
+});
+
+// Login
+document.getElementById("loginForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  showMessage("Signing in...");
+
+  const email = document.getElementById("loginEmail").value.trim();
+  const password = document.getElementById("loginPassword").value;
+
+  const {error} = await client.auth.signInWithPassword({
+    email,
+    password
+  });
+
+  if(error) {
+    showMessage(error.message);
+    return;
+  }
+
+  showMessage("Login successful!");
+  await refreshAccount();
+});
+
+// Password recovery
+document.getElementById("forgotBtn").addEventListener("click", async () => {
+  const email = document.getElementById("loginEmail").value.trim();
+
+  if(!email) {
+    showMessage("Enter your email in the login box first.");
+    return;
+  }
+
+  const {error} = await client.auth.resetPasswordForEmail(email, {
+    redirectTo: window.location.origin
+  });
+
+  showMessage(error ? error.message : "Check your email for password recovery instructions.");
+});
+
+// Logout
+document.getElementById("logoutBtn").addEventListener("click", async () => {
+  const {error} = await client.auth.signOut();
+
+  if(error) {
+    alert(error.message);
+    return;
+  }
+
+  await refreshAccount();
+});
+
+refreshAccount();
+</script>
+</body>
+</html>
